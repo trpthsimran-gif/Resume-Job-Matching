@@ -1,16 +1,16 @@
 # Resume–Job Matching & Skill Gap Analysis (Python)
 
 This project compares a candidate’s **Resume (PDF)** with a **Job Description** and generates:
-- ✅ Resume–Job Match Score (TF-IDF + Cosine Similarity)
-- ✅ Skill Match Percentage
-- ✅ Missing Skills (Skill Gap)
-- ✅ Skill-wise Match Report (CSV)
-- ✅ Visualization Chart (Bar graph)
-- ✅ Optional SQLite Database storage
+-  Resume–Job Match Score (TF-IDF + Cosine Similarity)
+-  Skill Match Percentage
+-  Missing Skills (Skill Gap)
+-  Skill-wise Match Report (CSV)
+-  Visualization Chart (Bar graph)
+-  Optional SQLite Database storage
 
 ---
 
-## 🔥 Features
+##  Features
 - Extract resume text from PDF using `pdfplumber`
 - Clean and preprocess text
 - Calculate similarity score using **TF-IDF Vectorizer + Cosine Similarity**
@@ -23,7 +23,7 @@ This project compares a candidate’s **Resume (PDF)** with a **Job Description*
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 - Python 3
 - pandas
 - pdfplumber
@@ -33,7 +33,7 @@ This project compares a candidate’s **Resume (PDF)** with a **Job Description*
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```bash
 Project-1-Resume-Job-Matching/
